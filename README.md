@@ -5,7 +5,7 @@
 A zero-dependency scientific computing library for Python. No NumPy, SciPy, or PyTorch — just the Python standard library.
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](#)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](#)
+
 
 ---
 
@@ -197,10 +197,9 @@ calculi/
 | Quantisation | No | **Yes (QuantizedArray)** |
 | Compression | No | **Yes (built-in)** |
 | HTTPS | No | **Yes (stdlib only)** |
-| Interactive REPL | No | **Yes (!magics)** |
 
 ---
 
 ## License
-
-MIT
+MIT License Copyright (c) 2026 kabilan3120
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](#)
