@@ -12,7 +12,7 @@ A zero-dependency scientific computing library for Python. No NumPy, SciPy, or P
 ## Install
 
 ```bash
-git clone https://github.com/<your-handle>/calculi.git
+git clone https://github.com/kabilan3120/calculi.git
 cd calculi
 pip install -e .
 ```
